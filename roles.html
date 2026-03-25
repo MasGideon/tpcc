@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CC Roles - Tamil Pasanga Convoy Control</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Tamil Pasanga CC Logo" class="brand-logo">
+                <span>Tamil Pasanga CC</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="roles.html" class="active">CC Roles</a></li>
+                <li><a href="sop.html">CC SOP</a></li>
+                <li><a href="index.html#rules">CC Rules</a></li>
+                <li><a href="https://truckersmp.com/rules" target="_blank">TruckersMP Rules</a></li>
+                <li><a href="index.html#gallery">Gallery</a></li>
+                <li><a href="contact.html" class="contact-btn">Contact Us</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+        <!-- Mobile Dropdown -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="index.html#home">Home</a>
+            <a href="roles.html" class="active">CC Roles</a>
+            <a href="sop.html">CC SOP</a>
+            <a href="index.html#rules">CC Rules</a>
+            <a href="https://truckersmp.com/rules" target="_blank">TruckersMP Rules</a>
+            <a href="index.html#gallery">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Roles Hero -->
+    <header class="hero" id="home" style="min-height: 400px; height: 50vh;">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay" style="background: linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, var(--bg-base) 100%);"></div>
+        <div class="hero-content">
+            <span class="badge">Convoy Control</span>
+            <h1 style="font-size: clamp(2.5rem, 6vw, 4rem);">Role Responsibilities</h1>
+            <p>The definitive structure and command hierarchy for all our CC operations.</p>
+        </div>
+    </header>
+
+    <!-- Rules Section (For Roles) -->
+    <main class="rules-section" id="roles" style="padding-top: 4rem;">
+        <div class="container">
+            <div class="rules-grid">
+                
+                <!-- 1. CC Supervisor -->
+                <div class="rule-card">
+                    <div class="rule-icon"><i class="fa-solid fa-user-tie"></i></div>
+                    <h3>01. CC Supervisor</h3>
+                    <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">Primary Role: Oversight & Authority</p>
+                    
+                    <button class="expand-btn" onclick="toggleDetails(this)">View Responsibilities <i class="fa-solid fa-chevron-down"></i></button>
+
+                    <div class="rule-details">
+                        <div class="details-inner">
+                            <ul>
+                                <li>Final decision-maker for convoy planning.</li>
+                                <li>Approves route, timing, and CC deployment.</li>
+                                <li>Monitors overall convoy and CC performance.</li>
+                                <li>Intervenes only in critical situations.</li>
+                                <li>Handles disciplinary actions if needed.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Lead CC -->
+                <div class="rule-card">
+                    <div class="rule-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>02. Lead CC (Coordinator)</h3>
+                    <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">Primary Role: Command & Coordination</p>
+                    
+                    <button class="expand-btn" onclick="toggleDetails(this)">View Responsibilities <i class="fa-solid fa-chevron-down"></i></button>
+
+                    <div class="rule-details">
+                        <div class="details-inner">
+                            <ul>
+                                <li>Acts as the central control unit of the convoy.</li>
+                                <li>Does NOT have to be the front truck.</li>
+                                <li>Coordinates all CC members throughout the convoy.</li>
+                            </ul>
+                            <hr style="border: 0; border-top: 1px dashed var(--border-color); margin: 1.5rem 0;">
+                            <p style="color: #fff; font-weight: 600; margin-bottom: 1rem;">Responsibilities:</p>
+                            <ul>
+                                <li>Assigns positions to CC members before convoy start.</li>
+                                <li>Gives all operational commands: Move / Stop / Slow / Regroup.</li>
+                                <li>Maintains communication discipline on voice.</li>
+                                <li>Receives updates from CC members and makes decisions.</li>
+                                <li><strong>Adjusts convoy flow based on:</strong> Traffic, Incidents, Route conditions.</li>
+                                <li>Ensures no confusion between CC members.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. CC Members -->
+                <div class="rule-card">
+                    <div class="rule-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3>03. CC Members</h3>
+                    <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">Primary Role: Execution & Field Control</p>
+
+                    <button class="expand-btn" onclick="toggleDetails(this)">View Responsibilities <i class="fa-solid fa-chevron-down"></i></button>
+
+                    <div class="rule-details">
+                        <div class="details-inner">
+                            <ul>
+                                <li>Follow Lead CC instructions strictly.</li>
+                                <li><strong>Handle:</strong> Intersections, Blocking traffic when required, Maintaining convoy structure.</li>
+                                <li><strong>Report real-time updates to Lead CC:</strong> "Rear clear", "Traffic incoming", "Accident at middle".</li>
+                                <li><strong>Assist with:</strong> Rejoining vehicles, Managing gaps or splits.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Global Rules Disclaimer -->
+            <div class="global-rules-banner">
+                <div class="banner-icon">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+                <div class="banner-text">
+                    <h3>Important Notice</h3>
+                    <p>All other <a href="https://truckersmp.com/rules" target="_blank">TruckersMP Rules</a> Apply directly continuously across all our operations.</p>
+                </div>
+                <a href="https://truckersmp.com/rules" target="_blank" class="rule-link-btn">Read Rules <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="logo.png" alt="Tamil Pasanga CC Logo" class="brand-logo">
+                    <span>Tamil Pasanga CC</span>
+                </div>
+                <p>Bringing players together on TruckersMP. Our Convoy Control ensures smooth navigation, safety, and discipline on the road.</p>
+                <div class="socials">
+                    <a href="https://discord.com/invite/FtYBxZxTBF" class="social-icon" target="_blank"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-wrapper">
+                <div class="footer-links">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="roles.html">CC Roles</a></li>
+                        <li><a href="sop.html">CC SOP</a></li>
+                        <li><a href="index.html#rules">CC Guidelines</a></li>
+                        <li><a href="contact.html">Contact Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="https://truckersmp.com" target="_blank">TruckersMP</a></li>
+                        <li><a href="https://truckersmp.com/rules" target="_blank">Server Rules</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="bottom-content">
+                <p>&copy; 2026 Tamil Pasanga VTC. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-use.html">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            const icon = menuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+        const observerOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    setTimeout(() => { entry.target.style.transitionDelay = '0s'; }, 600);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        document.querySelectorAll('.rule-card').forEach((card, index) => {
+            card.style.transitionDelay = `${(index % 3) * 0.15}s`;
+            observer.observe(card);
+        });
+
+        function toggleDetails(btn) {
+            btn.classList.toggle('active');
+            const details = btn.nextElementSibling;
+            details.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Tamil Pasanga Convoy Control</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Tamil Pasanga CC Logo" class="brand-logo">
+                <span>Tamil Pasanga CC</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="roles.html">CC Roles</a></li>
+                <li><a href="sop.html">CC SOP</a></li>
+                <li><a href="index.html#rules">CC Rules</a></li>
+                <li><a href="https://truckersmp.com/rules" target="_blank">TruckersMP Rules</a></li>
+                <li><a href="index.html#gallery">Gallery</a></li>
+                <li><a href="contact.html" class="contact-btn active">Contact Us</a></li>
+            </ul>
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+        <!-- Mobile Dropdown -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="index.html#home">Home</a>
+            <a href="roles.html">CC Roles</a>
+            <a href="sop.html">CC SOP</a>
+            <a href="index.html#rules">CC Rules</a>
+            <a href="https://truckersmp.com/rules" target="_blank">TruckersMP Rules</a>
+            <a href="index.html#gallery">Gallery</a>
+            <a href="contact.html" class="active">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="document-section contact-page-section">
+        <div class="contact-container">
+            <div class="section-header">
+                <h2>Get in <span>Touch</span></h2>
+                <p>Join our Discord server or visit our official TruckersMP VTC page.</p>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="contact-cards-wrapper">
+                <a href="https://discord.com/invite/FtYBxZxTBF" target="_blank" class="contact-card discord-card">
+                    <i class="fa-brands fa-discord"></i>
+                    <h3>Join our Discord</h3>
+                    <p>Connect with the community and CC team</p>
+                </a>
+                
+                <a href="https://truckersmp.com/vtc/73933-tamil_pasanga" target="_blank" class="contact-card tmp-card">
+                    <i class="fa-solid fa-truck"></i>
+                    <h3>TruckersMP VTC</h3>
+                    <p>View our official VTC profile</p>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="logo.png" alt="Tamil Pasanga CC Logo" class="brand-logo">
+                    <span>Tamil Pasanga CC</span>
+                </div>
+                <p>Bringing players together on TruckersMP. Our Convoy Control ensures smooth navigation, safety, and discipline on the road.</p>
+                <div class="socials">
+                    <a href="https://discord.com/invite/FtYBxZxTBF" class="social-icon" target="_blank"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-wrapper">
+                <div class="footer-links">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="roles.html">CC Roles</a></li>
+                        <li><a href="sop.html">CC SOP</a></li>
+                        <li><a href="index.html#rules">CC Guidelines</a></li>
+                        <li><a href="contact.html">Contact Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="https://truckersmp.com" target="_blank">TruckersMP</a></li>
+                        <li><a href="https://truckersmp.com/rules" target="_blank">Server Rules</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="bottom-content">
+                <p>&copy; 2026 Tamil Pasanga VTC. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-use.html">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            const icon = menuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            } else {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            }
+        });
+    </script>
+</body>
+</html>
