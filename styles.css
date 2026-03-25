@@ -1034,7 +1034,7 @@ strong {
 }
 .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 1.5rem;
     margin-top: 2rem;
 }
@@ -1045,11 +1045,52 @@ strong {
     border-radius: var(--card-radius);
     border: 2px solid var(--border-color);
     transition: var(--transition);
+    cursor: pointer;
 }
 .gallery-img:hover {
     transform: scale(1.02);
     border-color: var(--primary);
     box-shadow: 0 15px 30px rgba(80, 255, 0, 0.2);
+}
+
+/* Lightbox */
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(8px);
+}
+.lightbox.active {
+    display: flex;
+}
+.lightbox-img {
+    max-width: 90vw;
+    max-height: 88vh;
+    border-radius: var(--card-radius);
+    border: 2px solid rgba(80, 255, 0, 0.3);
+    box-shadow: 0 0 60px rgba(80, 255, 0, 0.15);
+    object-fit: contain;
+}
+.lightbox-close {
+    position: fixed;
+    top: 1.5rem;
+    right: 2rem;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2.5rem;
+    cursor: pointer;
+    line-height: 1;
+    opacity: 0.7;
+    transition: var(--transition);
+}
+.lightbox-close:hover {
+    opacity: 1;
+    color: var(--primary);
 }
 
 /* ---------------- Layout Utilities ---------------- */
@@ -1075,6 +1116,8 @@ strong {
 
     .rules-section { padding: 4rem 1.5rem; }
     .rules-grid { grid-template-columns: 1fr; }
+
+    .gallery-grid { grid-template-columns: 1fr; }
 
     .global-rules-banner {
         flex-direction: column;

@@ -105,12 +105,24 @@
                 <div class="header-line"></div>
             </div>
             <div class="gallery-grid">
-                <img src="hero_bg.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy">
-                <img src="eut2_hq_69c2d2ea.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy">
-                <img src="eut2_hq_69c2d2fb.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy">
+                <img src="hero_bg.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy" onclick="openLightbox(this)">
+                <img src="eut2_hq_69c2d2ea.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy" onclick="openLightbox(this)">
+                <img src="eut2_hq_69c2d2fb.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy" onclick="openLightbox(this)">
+                <img src="cc 1.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy" onclick="openLightbox(this)">
+                <img src="cc 2.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy" onclick="openLightbox(this)">
+                <img src="cc 3.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy" onclick="openLightbox(this)">
+                <img src="cc 4.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy" onclick="openLightbox(this)">
+                <img src="cc 5.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy" onclick="openLightbox(this)">
+                <img src="cc 6.png" alt="Tamil Pasanga VTC Convoy" class="gallery-img" loading="lazy" onclick="openLightbox(this)">
             </div>
         </div>
     </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+    </div>
 
     <!-- Footer Section -->
     <footer class="footer">
@@ -195,6 +207,19 @@
                 icon.classList.add('fa-bars');
             });
         });
+    </script>
+
+    <script>
+        function openLightbox(img) {
+            document.getElementById('lightbox-img').src = img.src;
+            document.getElementById('lightbox').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
     </script>
 </body>
 </html>
